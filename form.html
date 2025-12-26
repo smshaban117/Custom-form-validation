@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" src="styles.css">
+    <script src="form.js" defer></script>
+    <title>Document</title>
+</head>
+<body>
+        <form id="practiceForm" novalidate>
+            <div>
+            <label for="email">Email:</label>
+            <input type="email" name="email" id="email" required minlength="8">
+            <span class="emailError"></span>
+            </div>
+
+            <div>
+                <label for="country">Country:</label>
+                <input type="text" name="country" id="country" pattern="[A-Za-z\s]+" required>
+                <span class="countryError"></span>
+            </div>
+
+            <div>
+                <label for="post">Post:</label>
+                <input type="text" name="postalAddress" id="post" pattern="\d{5}" required>
+                <span class="postError"></span>
+            </div>
+
+            <div>
+                <label for="password">Password:</label>
+                <input type="password" name="password" id="password" pattern="(?=.*[A-Za-z])(?=.*\d)[A-Za-z\d]+" minlength="8" required>
+                <span class="passwordError"></span>
+            </div>
+
+            <div>
+                <label for="passwordConfirm">Password confirmation:</label>
+                <input type="password" name="passwordConfirm" id="passwordConfirm" required>
+                <span class="passwordConfirmError"></span>
+            </div>
+
+            <button type="submit">Submit</button>
+        </form>
+    
+</body>
+</html>
